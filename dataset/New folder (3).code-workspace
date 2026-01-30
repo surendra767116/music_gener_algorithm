@@ -1,0 +1,15 @@
+{
+	"folders": [
+		{
+			"name": "New folder (3)",
+			"path": "../../New folder (3)"
+		},
+		{
+			"name": "dataset",
+			"path": "."
+		}
+	],
+	"settings": {
+		"liveServer.settings.multiRootWorkspaceName": "dataset"
+	}
+}
